@@ -11,7 +11,7 @@ I build practical applications that combine **AI, modern web technologies, and u
 ## 🚀 About Me
 
 - 🎓 Computer Science Student
-- 🤖 Interested in AI & Machine Learning
+- 🤖 AI & Machine Learning enthusiast
 - 🧠 Focused on Natural Language Processing
 - 🇪🇹 Building Amharic Language Technologies
 - 🌐 Developing AI-powered Web Applications
@@ -20,105 +20,105 @@ I build practical applications that combine **AI, modern web technologies, and u
 
 ---
 
-# 💻 Applications & Projects
+## 💻 Applications & Projects
 
-## 🇪🇹 Amharic AI Summarization System
+### 🇪🇹 Amharic AI Summarization System
 
-An AI-powered application for generating concise summaries from Amharic text using Transformer-based Natural Language Processing models.
+An AI-powered web application for generating concise summaries from Amharic text using Transformer-based Natural Language Processing models.
 
-**Technologies:**
+**Tech Stack:**  
 `Python` `PyTorch` `Transformers` `mT5` `FastAPI` `React`
 
-**Key Areas:**
+**Focus:**
 - Amharic Text Summarization
 - Transformer Models
-- NLP
+- Natural Language Processing
 - REST API
 - React Web Interface
 
-🔗 **Repository:** Coming soon
+🔗 **Repository:** Add your repository link
 
 ---
 
-## 🎙️ Amharic Speech-to-Text System
+### 🎙️ Amharic Speech-to-Text System
 
-An AI/NLP project focused on converting spoken Amharic language into written text.
+An AI/NLP application focused on converting spoken Amharic language into written text.
 
-**Technologies:**
+**Tech Stack:**  
 `Python` `Machine Learning` `Speech Recognition` `NLP`
 
-**Key Areas:**
-- Amharic Speech Recognition
-- Audio Processing
+**Focus:**
 - Automatic Speech Recognition
+- Amharic Speech Processing
+- Audio Processing
 - Natural Language Processing
 
-🔗 **Repository:** Coming soon
+🔗 **Repository:** Add your repository link
 
 ---
 
-## 🌤️ Semart Weather Ethiopia
+### 🌤️ Semart Weather Ethiopia
 
 A mobile weather application designed to provide weather information with a focus on the Ethiopian context.
 
-**Technologies:**
-`Flutter` `Dart` `Weather API`
+**Tech Stack:**  
+`Flutter` `Dart` `Weather API` `Dio`
 
 **Features:**
-- Weather information
-- API integration
-- Location-based weather
-- Amharic / English support
+- 🌦️ Weather information
+- 📍 Location-based weather
+- 🌐 Weather API integration
+- 🇪🇹 Amharic / English support
 
-🔗 **Repository:** Coming soon
+🔗 **Repository:** Add your repository link
 
 ---
 
-## 🌉 UniBridge
+### 🌉 UniBridge
 
-An intelligent platform concept designed to connect students and graduates with internship and job opportunities.
+An intelligent platform designed to connect students and graduates with internship and job opportunities.
 
-**Technologies:**
+**Tech Stack:**  
 `React` `JavaScript` `Backend API` `Database`
 
-**Key Areas:**
+**Focus:**
 - Internship Matching
 - Job Opportunities
 - Student Profiles
 - Career Platform
 - Web Application Development
 
-🔗 **Repository:** Coming soon
+🔗 **Repository:** Add your repository link
 
 ---
 
-## 🏃 Addis Runner
+### 🏃 Addis Runner
 
-A mobile game concept inspired by Addis Ababa and Ethiopian culture.
+An Ethiopian-themed mobile game concept inspired by Addis Ababa.
 
-**Technologies:**
+**Tech Stack:**  
 `Flutter` `Dart`
 
-**Key Areas:**
+**Focus:**
 - Mobile Game Development
 - Character Design
 - Interactive UI
 - Ethiopian-themed Gameplay
 
-🔗 **Repository:** Coming soon
+🔗 **Repository:** Add your repository link
 
 ---
 
-# 🛠️ Technical Skills
+## 🛠️ Technical Skills
 
-### Programming Languages
+### Languages
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat&logo=dart&logoColor=white)
 
-### AI / Machine Learning
+### AI & Machine Learning
 
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
 ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat&logo=huggingface&logoColor=black)
@@ -149,7 +149,7 @@ A mobile game concept inspired by Addis Ababa and Ethiopian culture.
 
 ---
 
-# 📚 Currently Learning
+## 📚 Currently Learning
 
 - Advanced Natural Language Processing
 - Transformer Architectures
@@ -160,7 +160,7 @@ A mobile game concept inspired by Addis Ababa and Ethiopian culture.
 
 ---
 
-# 🎯 Career Goal
+## 🎯 Career Goal
 
 My goal is to become a strong **AI / Machine Learning and Full-Stack Software Engineer** by building practical, scalable, and user-focused software solutions.
 
@@ -168,9 +168,9 @@ I am especially interested in developing technologies that improve access to dig
 
 ---
 
-# 📫 Connect With Me
+## 📫 Connect With Me
 
-- 🐙 GitHub: [@natane21](https://github.com/natane21)
+🐙 **GitHub:** [@natane21](https://github.com/natane21/new-project)
 
 ---
 
