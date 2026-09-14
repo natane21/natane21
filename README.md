@@ -1,34 +1,122 @@
-# 👋 Hi, I'm Dani
+# 👋 Hi, I'm Natane
 
 ### Computer Science Student | AI & NLP Developer | Full-Stack Developer
 
-I’m a Computer Science student passionate about building practical software and AI-powered solutions.
+I’m a Computer Science student passionate about **Artificial Intelligence, Natural Language Processing, Amharic Language Technology, and Full-Stack Web Development**.
 
-My current focus is **Artificial Intelligence, Natural Language Processing, Amharic Language Technology, and Full-Stack Web Development**.
-
-I enjoy turning ideas into useful applications, experimenting with machine learning models, and building clean, user-friendly interfaces.
+I build practical applications that combine **AI, modern web technologies, and user-focused design**.
 
 ---
 
-## 🚀 What I'm Working On
+## 🚀 About Me
 
-- 🤖 Amharic AI & Natural Language Processing
-- 📝 Amharic Text Summarization
-- 🎙️ Amharic Speech-to-Text
-- 🌐 AI-powered Web Applications
-- ⚛️ React Frontend Development
-- ⚡ FastAPI Backend Development
-- 🧠 Machine Learning & Transformer Models
+- 🎓 Computer Science Student
+- 🤖 Interested in AI & Machine Learning
+- 🧠 Focused on Natural Language Processing
+- 🇪🇹 Building Amharic Language Technologies
+- 🌐 Developing AI-powered Web Applications
+- 📱 Exploring Mobile Application Development
+- 💡 Interested in solving real-world problems with technology
 
 ---
 
-## 🛠️ Tech Stack
+# 💻 Applications & Projects
 
-### Languages
+## 🇪🇹 Amharic AI Summarization System
+
+An AI-powered application for generating concise summaries from Amharic text using Transformer-based Natural Language Processing models.
+
+**Technologies:**
+`Python` `PyTorch` `Transformers` `mT5` `FastAPI` `React`
+
+**Key Areas:**
+- Amharic Text Summarization
+- Transformer Models
+- NLP
+- REST API
+- React Web Interface
+
+🔗 **Repository:** Coming soon
+
+---
+
+## 🎙️ Amharic Speech-to-Text System
+
+An AI/NLP project focused on converting spoken Amharic language into written text.
+
+**Technologies:**
+`Python` `Machine Learning` `Speech Recognition` `NLP`
+
+**Key Areas:**
+- Amharic Speech Recognition
+- Audio Processing
+- Automatic Speech Recognition
+- Natural Language Processing
+
+🔗 **Repository:** Coming soon
+
+---
+
+## 🌤️ Semart Weather Ethiopia
+
+A mobile weather application designed to provide weather information with a focus on the Ethiopian context.
+
+**Technologies:**
+`Flutter` `Dart` `Weather API`
+
+**Features:**
+- Weather information
+- API integration
+- Location-based weather
+- Amharic / English support
+
+🔗 **Repository:** Coming soon
+
+---
+
+## 🌉 UniBridge
+
+An intelligent platform concept designed to connect students and graduates with internship and job opportunities.
+
+**Technologies:**
+`React` `JavaScript` `Backend API` `Database`
+
+**Key Areas:**
+- Internship Matching
+- Job Opportunities
+- Student Profiles
+- Career Platform
+- Web Application Development
+
+🔗 **Repository:** Coming soon
+
+---
+
+## 🏃 Addis Runner
+
+A mobile game concept inspired by Addis Ababa and Ethiopian culture.
+
+**Technologies:**
+`Flutter` `Dart`
+
+**Key Areas:**
+- Mobile Game Development
+- Character Design
+- Interactive UI
+- Ethiopian-themed Gameplay
+
+🔗 **Repository:** Coming soon
+
+---
+
+# 🛠️ Technical Skills
+
+### Programming Languages
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat&logo=dart&logoColor=white)
 
 ### AI / Machine Learning
 
@@ -49,6 +137,10 @@ I enjoy turning ideas into useful applications, experimenting with machine learn
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
 
+### Mobile Development
+
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white)
+
 ### Database & Tools
 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
@@ -57,35 +149,7 @@ I enjoy turning ideas into useful applications, experimenting with machine learn
 
 ---
 
-## ⭐ Featured Projects
-
-### 🇪🇹 Amharic AI Summarization System
-
-An AI-powered system designed to summarize Amharic text using modern Natural Language Processing and Transformer-based models.
-
-**Tech:** Python • PyTorch • Transformers • mT5 • FastAPI • React
-
-### 🎙️ Amharic Speech-to-Text
-
-A speech recognition project focused on converting Amharic speech into written text.
-
-**Tech:** Python • Speech Recognition • NLP • Machine Learning
-### 🌤️ Semart Weather Ethiopia
-   Flutter + Weather API
-   Ethiopian weather application
-
-### 🌉 UniBridge
- Internship & job matching platform
-
-An intelligent platform concept connecting students and graduates with internship and career opportunities.
-
-**Tech:** React • Backend API • Database
-
-### 💻 Portfolio / Web Applications
-   React + JavaScript
-
-
-## 📚 Currently Learning
+# 📚 Currently Learning
 
 - Advanced Natural Language Processing
 - Transformer Architectures
@@ -96,17 +160,17 @@ An intelligent platform concept connecting students and graduates with internshi
 
 ---
 
-## 🎯 Career Goal
+# 🎯 Career Goal
 
-To become a strong **AI / Machine Learning and Full-Stack Software Engineer** by building real-world solutions, especially technologies that improve access to digital services in local languages.
+My goal is to become a strong **AI / Machine Learning and Full-Stack Software Engineer** by building practical, scalable, and user-focused software solutions.
+
+I am especially interested in developing technologies that improve access to digital services through **Amharic and other local languages**.
 
 ---
 
-## 📫 Connect With Me
+# 📫 Connect With Me
 
-- GitHub: [@natane21](https://github.com/natane21)
-- LinkedIn: Coming soon
-- Portfolio: Coming soon
+- 🐙 GitHub: [@natane21](https://github.com/natane21)
 
 ---
 
