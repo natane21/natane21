@@ -1,3 +1,8 @@
+
+<p align="center">
+  <img src="./github-banner.png.png" alt="Natane Sitotaw GitHub Banner" width="100%">
+</p>
+
 # 👋 Hi, I'm Natane
 
 ### Computer Science Student | AI & NLP Developer | Full-Stack Developer
